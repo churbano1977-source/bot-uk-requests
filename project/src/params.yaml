@@ -1,0 +1,197 @@
+{
+    "catchAll": {
+        "phrases": [
+            "/start"
+        ]
+    },
+    "speechNotRecognized": {
+        "phrases": [
+            "Вас плохо слышно, повторите, пожалуйста!"
+        ]
+    },
+    "fulfillment": {
+        "settings": {
+            "default": {
+                "url": ""
+            },
+            "channels": []
+        },
+        "actions": [
+            {
+                "state": "/newNode_8",
+                "action": "заявка по авариям и неисправно",
+                "color": "#f79256"
+            },
+            {
+                "state": "/newNode_18",
+                "action": "проверка заявки на мат/символы",
+                "color": "#9593d9"
+            },
+            {
+                "state": "/newNode_31",
+                "action": "Ввод фамилии",
+                "color": "#fbc2b5"
+            },
+            {
+                "state": "/newNode_32",
+                "action": "Проверка ввода фамилии",
+                "color": "#71a9f7"
+            },
+            {
+                "state": "/newNode_43",
+                "action": "Ввод адреса",
+                "color": "#f991cc"
+            },
+            {
+                "state": "/newNode_45",
+                "action": "Проверка ввода адреса",
+                "color": "#96bdc6"
+            },
+            {
+                "state": "/newNode_4",
+                "action": "Приветствие",
+                "color": "#1ccad8"
+            },
+            {
+                "state": "/newNode_5",
+                "action": "Авария",
+                "color": "#ef767a"
+            },
+            {
+                "state": "/newNode_13",
+                "action": "Неисправность",
+                "color": "#edc9ff"
+            },
+            {
+                "state": "/newNode_12",
+                "action": "Содержание дома",
+                "color": "#f79256"
+            },
+            {
+                "state": "/newNode_70",
+                "action": "Начисления и документы",
+                "color": "#c9c9ee"
+            },
+            {
+                "state": "/newNode_64",
+                "action": "Ввод телефона",
+                "color": "#9bc995"
+            },
+            {
+                "state": "/newNode_62",
+                "action": "Проверка ввода телефона",
+                "color": "#bbbe64"
+            },
+            {
+                "state": "/newNode_15",
+                "action": "Выход после трех попыток",
+                "color": "#ef767a"
+            },
+            {
+                "state": "/newNode_40",
+                "action": "Выход после трех попыток",
+                "color": "#ef767a"
+            },
+            {
+                "state": "/newNode_52",
+                "action": "Выход после трех попыток",
+                "color": "#ef767a"
+            },
+            {
+                "state": "/newNode_19",
+                "action": "Повтор при ошибке",
+                "color": "#9fd356"
+            },
+            {
+                "state": "/newNode_39",
+                "action": "Повтор при ошибке",
+                "color": "#9fd356"
+            },
+            {
+                "state": "/newNode_50",
+                "action": "Повтор при ошибке",
+                "color": "#9fd356"
+            },
+            {
+                "state": "/newNode_68",
+                "action": "Повтор при ошибке",
+                "color": "#9fd356"
+            },
+            {
+                "state": "/newNode_38",
+                "action": "Выход после трех попыток",
+                "color": "#ef767a"
+            },
+            {
+                "state": "/newNode_65",
+                "action": "Подтверждение заявки",
+                "color": "#dbb68f"
+            },
+            {
+                "state": "/newNode_59",
+                "action": "Выход",
+                "color": "#9bc995"
+            },
+            {
+                "state": "/newNode_47",
+                "action": "Подтверждение возврата вначало",
+                "color": "#c2b2b4"
+            },
+            {
+                "state": "/newNode_61",
+                "action": "Создание номера заявки",
+                "color": "#bbbe64"
+            },
+            {
+                "state": "/newNode_57",
+                "action": "Поиск номера исполнителя",
+                "color": "#9fd356"
+            },
+            {
+                "state": "/newNode_56",
+                "action": "Оправка смс исполнителю",
+                "color": "#fbc2b5"
+            },
+            {
+                "state": "/newNode_69",
+                "action": "смс отправлено",
+                "color": "#15e6cd"
+            },
+            {
+                "state": "/newNode_58",
+                "action": "письмо на емайл отправлено",
+                "color": "#1ccad8"
+            },
+            {
+                "state": "/newNode_55",
+                "action": "Отправка данных в таблицу",
+                "color": "#1ccad8"
+            },
+            {
+                "state": "/newNode_79",
+                "action": "Проверка отправки",
+                "color": "#edc9ff"
+            },
+            {
+                "state": "/newNode_78",
+                "action": "Заявка принята",
+                "color": "#f4e04d"
+            },
+            {
+                "state": "/newNode_81",
+                "action": "Сервисы не доступны",
+                "color": "#f991cc"
+            },
+            {
+                "state": "/newNode_86",
+                "action": "Повторная попытка отправки смс",
+                "color": "#f79256"
+            }
+        ]
+    },
+    "tariffLimit": {
+        "phrases": [
+            "Извините, работа временно приостановлена"
+        ]
+    }
+}
